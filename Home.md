@@ -8,7 +8,7 @@ Currently, the Albian Warp Client is a 64-bit Windows application. If you are ru
 
 # To Get Started
 1. Join the #albianwarp channel on the [CAOS Coding Cave discord.](https://discord.gg/4CHcmhC). You are probably going to run into a bunch of problems/bugs along the way and we will be able to help you out there. You'll also want to receive updates as newer versions are being released all the time. 
-2. Download the latest client from the [Releases](https://github.com/AlbianWarp/AlbianWarpClient/releases) page. As of writing, this is the one named "[AlbianWarpPythonClient_SCA_alpha_andromeda.zip](https://github.com/AlbianWarp/AlbianWarpClient/releases/download/alpha-andromeda/AlbianWarpPythonClient_SCA_alpha_andromeda.zip)"
+2. Download the latest client from the [Releases](https://github.com/AlbianWarp/AlbianWarpClient/releases) page. As of writing, this is the one named "[AlbianWarpPythonClient_alpha_v0.0.1-alpha.andromeda.zip](https://github.com/AlbianWarp/AlbianWarpClient/releases/download/v0.0.1-alpha.andromeda/AlbianWarpPythonClient_alpha_v0.0.1-alpha.andromeda.zip)"
    * You may need to alter the file "albianwarp.cfg" to point to your My Creatures directory if you find you are unable to send and receive creatures. To do this, open the file in notepad, remove the '#' in front of the 'my_creatures_directory' line, and change the path to point to your proper folder.
 3. Download the required bootstrap modifications from [here.](https://github.com/AlbianWarp/AlbianWarpGameModifications/archive/master.zip) Follow the instructions on [this page](https://github.com/AlbianWarp/AlbianWarpGameModifications/) to install.
 4. Make an account [here](https://alpha.albianwarp.com/register). You don't need to provide a valid email address.
