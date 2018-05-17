@@ -23,8 +23,6 @@ Currently, the Albian Warp Client is a 64-bit Windows application. If you are ru
 
 # Known Issues
 
-* Chat is not yet implemented (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/12))
-* Creatures warping "twice" crash the portal scripts (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/11))
 * Creatures sit in the My Creatures folder for a while before warping in sometimes (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/5))
 * Deletion of sent creature files does not always work. You might need to regularly clear out your My Creatures folder if seeing those errors stack up bothers you.
 * Creatures sometimes try to warp in more than once (probably the same problem as the above)
