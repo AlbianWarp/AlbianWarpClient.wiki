@@ -8,7 +8,7 @@ Currently, the Albian Warp Client is a Windows application. If you are running C
 
 # To Get Started
 1. Join the #albianwarp channel on the [CAOS Coding Cave discord](https://discord.gg/4CHcmhC). You are probably going to run into a bunch of problems/bugs along the way and we will be able to help you out there. You'll also want to receive updates as newer versions are being released all the time. 
-2. Download the latest client from the [Releases](https://github.com/AlbianWarp/AlbianWarpClient/releases) page. As of writing, this is the one named "[AlbianWarpPythonClient_alpha_v0.0.2-alpha.baboon.zip](https://github.com/AlbianWarp/AlbianWarpClient/releases/download/v0.0.2-alpha.baboon/AlbianWarpPythonClient_alpha_v0.0.2-alpha.baboon.zip)"
+2. Download the latest client from the [Releases](https://github.com/AlbianWarp/AlbianWarpClient/releases) page.
    * There is both a 32-bit and a 64-bit version available for the client, however, the 32-bit version seems to have issues on actual 32-bit systems. If you are running a 32-bit version of Windows, you may not be able to play, but we would greatly appreciate you testing the 32-bit client anyway and reporting the errors you encounter.
    * You may need to alter the file "albianwarp.cfg" to point to your My Creatures directory if you find you are unable to send and receive creatures. To do this, open the file in notepad, remove the '#' in front of the 'my_creatures_directory' line, and change the path to point to your proper folder.
 3. Download the required bootstrap modifications from [here.](https://github.com/AlbianWarp/AlbianWarpGameModifications/archive/master.zip) Follow the instructions on [this page](https://github.com/AlbianWarp/AlbianWarpGameModifications/) to install.
@@ -20,11 +20,12 @@ Currently, the Albian Warp Client is a Windows application. If you are running C
 7. Log in to the Client with your username and password. If all goes well, you should be in!
 8. To gather useful information, make sure you keep autokill off and post any errors you encounter to the #albianwarp channel along with exactly what was going on when the error occurred. Keep an eye on the Client window for errors as well.
 9. Have fun feeling like it's 2001 all over again! Well, a bunch of bugs and crashes not withstanding.
-10. Keep an eye on the [Project Board](https://github.com/orgs/AlbianWarp/projects/1) and see what we're working on next! Feel free to suggest future features and modifications!
+10. Keep an eye on the [Project Board](https://github.com/orgs/AlbianWarp/projects/1) and see what we're working on next! Feel free to suggest future features and modifications, or even contribute yourself!
 
 # Known Issues
 
-* The Who's Wanted Register is not terribly accurate right now. This means online and offline messages that cause portals to light up/fade, users to exits the chatroom, and notifications to be sent don't always go off properly. (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/23)
+* The Albian Warp Client is not currently compatible with other external applications that talk to the game, such as the CAOS tool, the Biochemistry Set, the CAOS Debugger, and the inject portion of the Genetics Kit. If you use one of these programs to communicate with the game while Albian Warp is running, the client will probably crash or throw a Mutex Error. These sorts of errors can only be resolved by closing and re-opening your Docking Station engine to reset the Shared Memory Interface. (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/23))
+* The Who's Wanted Register is not terribly accurate right now. This means online and offline messages that cause portals to light up/fade, users to exits the chatroom, and notifications to be sent don't always go off properly. (see [Issue](https://github.com/AlbianWarp/AlbianWarpClient/issues/28))
 * Creatures sit in the My Creatures folder for a while before warping in sometimes (see [Issue](https://github.com/AlbianWarp/AlbianWarpGameModifications/issues/5))
 * Automatic deletion of sent creature files does not always work. You might need to regularly clear out your My Creatures folder if seeing those errors stack up bothers you.
 * Creatures sometimes try to warp in more than once (probably the same problem as the above)
